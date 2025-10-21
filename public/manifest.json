@@ -1,0 +1,27 @@
+{
+  "name": "Griots Comunicaciones & Producciones",
+  "short_name": "Griots",
+  "description": "Storytelling con propósito social desde el Caribe colombiano",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#D4745E",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["media", "communication", "social"],
+  "lang": "es-CO",
+  "dir": "ltr"
+}

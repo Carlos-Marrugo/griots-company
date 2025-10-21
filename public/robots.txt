@@ -1,0 +1,30 @@
+# Griots Comunicaciones & Producciones
+# https://griots.com
+
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /auth
+Disallow: /api
+
+# Sitemaps
+Sitemap: https://griots.com/sitemap.xml
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1
+
+# Specific rules for major search engines
+User-agent: Googlebot
+Allow: /
+Disallow: /admin
+Disallow: /auth
+
+User-agent: Bingbot
+Allow: /
+Disallow: /admin
+Disallow: /auth
+
+User-agent: Slurp
+Allow: /
+Disallow: /admin
+Disallow: /auth
